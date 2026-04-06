@@ -1,7 +1,7 @@
-DSA assignment - 1 
-Name : V. Abhinay Kumar
-Roll No : CDS/2025/1380
-Provisional Number : 250200281
+DSA assignment - 2
+Name : K. Vinay Kumar
+Roll No : CDS/2025/1902
+Provisional Number : 250200488
 Course Name : Data Structures 
 Data Structures Programs in C
 
